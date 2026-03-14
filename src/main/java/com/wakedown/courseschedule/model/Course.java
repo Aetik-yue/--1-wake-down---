@@ -16,7 +16,7 @@ public class Course {
     public Course() {
     }
 
-    public Course(String name, String teacher, String classroom, String weekDay, 
+    public Course(String name, String teacher, String classroom, String weekDay,
                   Integer startWeek, Integer endWeek, Integer startSection, Integer endSection) {
         this.name = name;
         this.teacher = teacher;
